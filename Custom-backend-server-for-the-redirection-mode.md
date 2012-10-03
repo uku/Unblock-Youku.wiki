@@ -11,9 +11,9 @@ _Please make sure you also upload the `crossdomain.xml` file if you are to use t
 
 ## Change the configuration of your extension
 
-Click the `Options` link in the [chrome://extensions](chrome://extensions) page.
+Right-click the extension icon, and then click the `Options` link.
 
-> ![](http://i.imgur.com/ACEjE.png)
+> ![](http://i.imgur.com/PYg5A.png)
 
 
 In the option page, you can change the URL of the backend server for the redirection mode.
