@@ -18,6 +18,6 @@ Right-click the extension icon, and then click the `Options` link.
 
 In the option page, you can change the URL of the backend server for the redirection mode.
 
-> ![](http://i.imgur.com/wCe22.png)
+> ![](http://i.imgur.com/s5BZm.png)
 
 You can also test your server before saving the new configuration, or reset the backend server to the default one.
