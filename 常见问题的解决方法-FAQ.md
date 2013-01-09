@@ -46,7 +46,7 @@ Unblock-Youku 扩展程序常根据各个网站的变化来进行相应的修复
 
 另外我们用来开发的电脑也是 MacBook。如果不能正常使用请参考上面的解决办法。
 
-## 8. 打开 XML 文件或 RSS 链接，浏览器页面崩溃
+## 8. 打开 XML 文件或 RSS 链接导致浏览器页面崩溃
 
 这个是 Chrome 的一个内部 bug 导致的问题，我们也反馈给了 Chrome 的开发团队，参见 http://crbug.com/151838 及 [issues/45#issuecomment-10589869](https://github.com/zhuzhuor/Unblock-Youku/issues/45#issuecomment-10589869)
 
