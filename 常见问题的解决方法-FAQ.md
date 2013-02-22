@@ -51,3 +51,9 @@ Unblock-Youku 扩展程序常根据各个网站的变化来进行相应的修复
 这个是 Chrome 的一个内部 bug 导致的问题，我们也反馈给了 Chrome 的开发团队，参见 http://crbug.com/151838 及 [issues/45#issuecomment-10589869](https://github.com/zhuzhuor/Unblock-Youku/issues/45#issuecomment-10589869)
 
 但是暂时也没有什么好的解决办法，如果平时使用 XML 或 RSS 比较多的话，只好先关闭 Unblock-Youku 扩展，需要时再在 chrome://extensions 页面开启。
+
+## 其它的问题
+
+请点击 Chrome 右上角的 Unblock-Youku 图标，然后点击 Contact Us / 联系我们 链接进行反馈。
+
+此链接会自动收集 Unblock-Youku 版本及操作系统等信息，方便我们定位和解决问题。

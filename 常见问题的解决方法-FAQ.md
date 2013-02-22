@@ -56,4 +56,4 @@ Unblock-Youku 扩展程序常根据各个网站的变化来进行相应的修复
 
 请点击 Chrome 右上角的 Unblock-Youku 图标，然后点击 Contact Us / 联系我们 链接进行反馈。
 
-此链接会自动收集 Unblock-Youku 版本及操作系统等信息，方便我们定位和解决问题。
+此链接会自动收集 Unblock-Youku 版本及操作系统信息，方便我们定位和解决问题。
