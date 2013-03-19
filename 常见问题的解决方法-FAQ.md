@@ -1,6 +1,6 @@
-注意：请尽量使用 [Google 官方原版 Chrome](https://www.google.com/intl/en/chrome/browser/) 安装 Unblock-Youku 扩展程序。
+注意：请使用 [Google 官方原版 Chrome](https://www.google.com/intl/en/chrome/browser/) 安装 Unblock-Youku 扩展程序。
 
-我们并不能保证 Unblock-Youku 能在第三方浏览器上例如 360浏览器 和 猎豹浏览器 上正常工作。
+**我们不能保证 Unblock-Youku 能在第三方浏览器上如 360浏览器 上正常工作。**
 
 ## 0. 不能正常安装，Web Store 提示 “此计算机不支持该应用，已停止安装”
 
