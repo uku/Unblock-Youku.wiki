@@ -50,13 +50,7 @@ Unblock-Youku 扩展程序常根据各个网站的变化来进行相应的修复
 
 另外我们用来开发的电脑也是 MacBook。如果不能正常使用请参考上面的解决办法。
 
-## 8. 打开 XML 文件或 RSS 链接导致浏览器页面崩溃
-
-这个是 Chrome 的一个内部 bug 导致的问题，我们也反馈给了 Chrome 的开发团队，参见 http://crbug.com/151838 及 [issues/45#issuecomment-10589869](https://github.com/zhuzhuor/Unblock-Youku/issues/45#issuecomment-10589869)
-
-但是暂时也没有什么好的解决办法，如果平时使用 XML 或 RSS 比较多的话，只好先关闭 Unblock-Youku 扩展，需要时再在 chrome://extensions 页面开启。
-
-## 9. 能否屏蔽优酷/土豆的广告？为什么优酷/土豆视频的广告屏蔽了之后会黑屏？
+## 8. 能否屏蔽优酷/土豆的广告？为什么优酷/土豆视频的广告屏蔽了之后会黑屏？
 
 我们的扩展程序不对优酷、土豆等网站的广告做任何处理。
 
