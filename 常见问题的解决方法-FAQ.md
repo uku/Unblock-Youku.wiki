@@ -1,6 +1,6 @@
-注意：请使用 [Google 官方原版 Chrome](https://www.google.com/intl/en/chrome/browser/) 安装 Unblock-Youku 扩展程序。
+➜ 注意：请使用 [Google 官方原版 Chrome](https://www.google.com/intl/en/chrome/browser/) 安装 Unblock-Youku 扩展程序。
 
-**我们不能保证 Unblock-Youku 能在第三方浏览器上如 360浏览器 上正常工作。**
+➜ 我们不能保证 Unblock-Youku 能在第三方浏览器上如 360浏览器 上正常工作。
 
 ## 0. 不能正常安装，Web Store 提示 “此计算机不支持该应用，已停止安装”
 
@@ -53,6 +53,8 @@ Unblock-Youku 扩展程序常根据各个网站的变化来进行相应的修复
 ## 8. 能否屏蔽优酷/土豆的广告？为什么优酷/土豆视频的广告屏蔽了之后会黑屏？
 
 我们的扩展程序不对优酷、土豆等网站的广告做任何处理。
+
+如果非常想去除广告/解除黑屏，我个人推荐可以试试 [优酷会员](http://vip.youku.com/) 等服务（对海外用户来说每月 ￥10 RMB 的费用应该不算非常贵）。
 
 ## 其它的问题
 
