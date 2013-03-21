@@ -22,7 +22,7 @@ Unblock-Youku 扩展程序常根据各个网站的变化来进行相应的修复
 
 推荐用户手动更新一下所有的扩展程序，手动更新请访问 chrome://extensions 页面，然后勾选上 developer mode，应该就可以看到 update extensions 的按钮了。
 
-## 3. 所有的网站的都不起效，再点开 Unblock-Youku 图标发现没有选上任何模式
+## 3. Unblock-Youku 的图标是灰色的，所有的网站的均不起效
 
 这可能是 Chrome 一个内部的 bug 造成的 ，我们已经反馈给了 Chrome 的开发团队，他们也在积极解决中，详见 http://crbug.com/158971
 
