@@ -37,7 +37,7 @@ Unblock-Youku 扩展程序常根据各个网站的变化来进行相应的修复
 
 这可能是 Chrome 一个内部的 bug 造成的 ，我们已经反馈给了 Chrome 的开发团队，他们也在积极解决中，详见 http://crbug.com/158971
 
-临时的解决办法请看这里 http://ub.uku.im/chrome-bug
+临时的解决办法请看这里 http://uku.im/chrome-bug
 
 ## 6. 视频播放时有声音但是没有图像，或者有图像但是没声音
 
@@ -53,7 +53,7 @@ Unblock-Youku 扩展程序常根据各个网站的变化来进行相应的修复
 
 ## 8. 与系统代理设置或者别的代理扩展程序有冲突
 
-请查看运行模式介绍 http://ub.uku.im/modes 的最后一部分。
+请查看运行模式介绍 http://uku.im/modes 的最后一部分。
 
 ## 9. 我用的是 Win8/Mac/MacBook，能不能用这个扩展程序？为什么装上之后不起效？
 
