@@ -3,7 +3,7 @@
 ## 准备工作：
 首先安装squid，编译和yum都可以
 
-然后安装 unblock-youku的local server， 在这里可以找到安装的教程https://github.com/zhuzhuor/Unblock-Youku/wiki/%E4%BB%A3%E7%90%86%E6%9C%8D%E5%8A%A1%E5%99%A8%E8%AE%BE%E7%BD%AE%E7%A4%BA%E4%BE%8B
+然后安装 unblock-youku的local server， 在这里可以找到安装的教程 http://uku.im/proxy
 
 ## squid conf的配置
 用squid的 url_regex acl载入pac的规则就好了。
