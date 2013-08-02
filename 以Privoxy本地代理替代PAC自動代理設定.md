@@ -61,11 +61,15 @@ smanager設定autostart.sh為boot, root
 檔案來源：privoxy android 執行檔來自http://3g.inandroid.cn/bbs/viewthread.php?tid=1116, 其他文件來自privoxy官網
 
 設定參考自以下網頁:
+
 http://www.privoxy.org/3.0.15/user-manual/
 Privoxy User Manual
+
 http://blog.csdn.net/lidawei201/article/details/6906218
 privoxy——广告过滤和自动代理切换
+
 http://cckpg.blogspot.com/2011/06/privoxy.html
 使用Privoxy实现通用选择性代理功能
+
 http://forum.xda-developers.com/showthread.php?t=1281738
 Web Browser With Black Background (Invert Colors / Night Mode) Through Proxy Filter
