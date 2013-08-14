@@ -13,15 +13,18 @@ unblock youku伺服器使用之Node.js對MIPS支援性很差, 很難用來運行
 已安裝OpenWRT系統的路由器
 
 1 SSH進去路由, 然後輸入指令安裝 privoxy
-    opkg update
-    opkg install privoxy
+>     opkg update
+>     opkg install privoxy
 
 2 把basicsetting里的設定文件解壓, 放到 /etc/privoxy
 
+https://www.dropbox.com/s/7ae1o14e0357id2/basicsetting.7z
+password: karlcheong
+
 3 輸入指令啟動 privoxy 
-    /etc/init.d/privoxy start
+>     /etc/init.d/privoxy start
 
 (可選:)輸入指令, 使路由啟動時自動運行 privoxy 代理
-    /etc/init.d/privoxy enable
+>     /etc/init.d/privoxy enable
 
 4 把要解鎖的裝置設定代理為  路由區域網IP:8123
