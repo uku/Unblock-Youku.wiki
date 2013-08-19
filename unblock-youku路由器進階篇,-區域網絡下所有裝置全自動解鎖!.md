@@ -1,6 +1,6 @@
 (如有關於路由伺服器的問題可至Issue [#106](https://github.com/zhuzhuor/Unblock-Youku/issues/106) 發表)
 
-本文是[簡便unblock youku路由器](https://github.com/zhuzhuor/Unblock-Youku/wiki/%E6%89%93%E9%80%A0%E7%B0%A1%E4%BE%BFunblock-youku%E8%B7%AF%E7%94%B1%E5%99%A8(%E4%BD%BF%E7%94%A8openwrt-&-privoxy))的進階應用
+本文是[簡便unblock youku路由器]( https://github.com/zhuzhuor/Unblock-Youku/wiki/%E6%89%93%E9%80%A0%E7%B0%A1%E4%BE%BFunblock-youku%E8%B7%AF%E7%94%B1%E5%99%A8%28%E4%BD%BF%E7%94%A8openwrt-&-privoxy%29)的進階應用
 Dnsmasq DNS + privoxy 路由器反向代理
 
 通過更改DNS返回的IP 把要解鎖url的域名指向privoxy架設的反向代理IP
