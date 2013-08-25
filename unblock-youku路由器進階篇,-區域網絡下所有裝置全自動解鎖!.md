@@ -20,6 +20,7 @@ openwrt系統路由器
 ###2 把basicsetting里的設定文件解壓, 放到 /etc/privoxy
 
 https://www.dropbox.com/s/su1p0j95igcycv1/reverseproxysetting.7z
+
 password: karlcheong
 
 ###3 輸入指令啟動 privoxy 
