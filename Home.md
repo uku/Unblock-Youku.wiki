@@ -11,3 +11,5 @@ Welcome to the Unblock-Youku wiki!
 [Custom backend server for the redirection mode](https://github.com/zhuzhuor/Unblock-Youku/wiki/Custom-backend-server-for-the-redirection-mode)
 
 [Debug常用页面截图示例](https://github.com/zhuzhuor/Unblock-Youku/wiki/%E5%B8%B8%E7%94%A8%E9%A1%B5%E9%9D%A2%E6%88%AA%E5%9B%BE%E7%A4%BA%E4%BE%8B)
+
+[更多页面请点击这里...](https://github.com/zhuzhuor/Unblock-Youku/wiki/_pages)
