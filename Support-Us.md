@@ -1,4 +1,4 @@
-The original Chinese post and discussion is at https://github.com/zhuzhuor/Unblock-Youku/issues/47
+The original discussion (in Chinese) is at https://github.com/zhuzhuor/Unblock-Youku/issues/47
 
 Please do not hesitate to [contact us](http://zhuzhu.org) if you have any concerns or suggestions.
 
