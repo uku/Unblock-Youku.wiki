@@ -7,7 +7,7 @@ Please do not hesitate to [contact us](http://zhuzhu.org) if you have any concer
 
 ## Introduction
 
-In v2.6, we introduced a new opt-in feature to our Chrome extension, in order to collect a small amount of compensation for the costs of our backend servers, **without showing annoying Ads or asking for users to pay or donate to us**.
+In v2.6, we introduced a new opt-in feature to our Chrome extension, in order to collect a small amount of compensation for the costs of our backend servers, **without showing annoying ads or asking for users to pay or donate to us**.
 This functionality is provided by [VigLink](http://uku.im/viglink.com), a web service invested by [Google Ventures](http://www.gv.com/portfolio/).
 
 ## What will it do?
@@ -18,7 +18,7 @@ When you specifically enable the *Support Us* feature, some links that you are c
 
 1. The VigLink feature is **default to be off and totally controlled by the user**. It will function only if the user specifically enables it.
 2. Even if the option is enabled, it is configured to **only work on insecure (HTTP-only) pages. Any sensitive data protected by [HTTPS](http://en.wikipedia.org/wiki/HTTP_Secure), such as Gmail, Facebook and online banking information, cannot be accessed.** In addition, we specifically disallow this feature on education, government, organization and Amazon websites.
-3. **Any existing Ads or affiliated links on websites will not be altered or interfered. The advertisement incomes of the website owners or publishers will not be affected.**
+3. **Any existing ads or affiliated links on websites will not be altered or interfered. The advertisement incomes of the website owners or publishers will not be affected.**
 4. Our extension never shows Ad Walls or pop-ups that force users to view or click. The user should barely notice the differences after enabling the VigLink option.
 
 
