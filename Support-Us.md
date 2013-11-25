@@ -17,7 +17,7 @@ When you specifically enable the *Support Us* feature, some links that you are c
 ## Important notes
 
 1. The VigLink feature is **default to be off and totally controlled by the user**. It will function only if the user specifically enables it.
-2. Even if the option is enabled, it is configured to **only work in insecure (HTTP-only) pages. Any sensitive data protected by [HTTPS](http://en.wikipedia.org/wiki/HTTP_Secure), such as Gmail, Facebook and online banking information, cannot be accessed.** In addition, we specifically disallow this feature on education, government, organization and Amazon websites.
+2. Even if the option is enabled, it is configured to **only work on insecure (HTTP-only) pages. Any sensitive data protected by [HTTPS](http://en.wikipedia.org/wiki/HTTP_Secure), such as Gmail, Facebook and online banking information, cannot be accessed.** In addition, we specifically disallow this feature on education, government, organization and Amazon websites.
 3. **Any existing Ads or affiliated links on websites will not be altered or interfered. The advertisement incomes of the website owners or publishers will not be affected.**
 4. Our extension never shows Ad Walls or pop-ups that force users to view or click. The user should barely notice the differences after enabling the VigLink option.
 
