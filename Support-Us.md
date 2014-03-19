@@ -28,3 +28,4 @@ There are some other ways to support the development and maintenance  of the pro
 
 * If you think VigLink is useful and want to try it by yourself, please use [this reference link](http://uku.im/viglink.com) to register. We will get a 35% commission from the fee you paid to VigLink.
 * If you want to run a $5/mon VPS on [DigitalOcean](https://www.digitalocean.com/?refcode=3aafccf46657), please use [this link](https://www.digitalocean.com/?refcode=3aafccf46657) to register. Our servers may get a $10 credit for future costs.
+* **NEW** You may [donate to our BitHub bot](https://coinbase.com/checkouts/6949904a6b7e4c2580587ead05ec24a8), which will automatically distribute the donation to open-source contributors for new commits. More information and discussions (in Chinese) is available at [issues/238](https://github.com/zhuzhuor/Unblock-Youku/issues/238)
