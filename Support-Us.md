@@ -1,3 +1,9 @@
+**[This functionality doesn't work anymore! Please stay tuned for further updates.]**
+
+
+***
+
+
 The original discussion (in Chinese) is at https://github.com/zhuzhuor/Unblock-Youku/issues/47
 
 Please do not hesitate to [contact us](http://zhuzhu.org) if you have any concerns or suggestions.
