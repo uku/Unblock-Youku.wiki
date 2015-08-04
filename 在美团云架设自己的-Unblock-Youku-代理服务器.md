@@ -53,7 +53,7 @@ yum update -y
 yum install -y squid
 ```
 
-## 配置和启动 Squid 代理程序
+## 步骤三：配置和启动 Squid 代理程序
 
 逐行运行下面的命令
 ```
