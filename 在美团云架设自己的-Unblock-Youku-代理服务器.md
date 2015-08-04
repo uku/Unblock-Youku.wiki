@@ -53,4 +53,27 @@ yum update -y
 yum install -y squid
 ```
 
-（未完待续...）
+## 配置和启动 Squid 代理程序
+
+逐行运行下面的命令
+```
+curl -o /opt/crx_url_list.txt http://pac.uku.im/regex
+mv /etc/squid/squid.conf /etc/squid/squid.conf.bak
+curl -o /etc/squid/squid.conf https://gist.githubusercontent.com/zhuzhuor/6b50406a9040e5c0b79d/raw/5e22f4b94158baacbb2c8b314c47e7ba763bbf6d/squid.conf
+```
+
+稍微检查下 `/etc/squid/squid.conf` 文件的内容，如有问题可以手动改成 http://git.io/vOLcM 里的内容
+```
+cat /etc/squid/squid.conf
+```
+
+开始运行 Squid
+```
+service squid start
+chkconfig squid on
+```
+
+检查 Squid 程序的运行状态，如果有个 `active (running)` 就说明已经正常运行了
+```
+systemctl status squid
+```
