@@ -1,6 +1,38 @@
 美团云现在最低的配置是 1M 带宽 1G 内存，足够个人使用了，价格是 65 元每月。阿里云青岛的最低配置的价格是 50 元每月，但是[网站备案后才能正常使用](https://github.com/zhuzhuor/Unblock-Youku/issues/320)，所以这篇文章就以美团云作为例来说明架设 Unblock-Youku 代理服务器的过程
 
-**欢迎用我们的美团云推荐链接 [https://mos.meituan.com/r/6a643d0d9a](https://mos.meituan.com/r/6a643d0d9a)**。
+**欢迎使用我们的美团云推荐链接 [https://mos.meituan.com/r/6a643d0d9a](https://mos.meituan.com/r/6a643d0d9a)**。
 用这链接注册的美团云账户的第一笔充值或者消费的 20% 会赠予我们
+
+## 步骤一：购买美团云云主机
+
+#### 选择最低的配置 1 核 1G 内存，操作系统选择 CentOS 7.0 64位
+
+> ![](http://i.imgur.com/5sbobam.png)
+
+#### 选择 **0GB 数据盘 1Mb 带宽**（这时价格会变成 65 元）
+
+> ![](http://i.imgur.com/RVVHNJ0.png)
+
+#### 设置主机名、登录方式、续费周期、防火墙
+* 主机名随便起，例如 proxy
+* 登录方式选择 **密码**
+* 续费周期可以按需选择，推荐 **月付费**
+* 点击防火墙设置的下拉菜单，选择 **新建防火墙策略**
+
+> ![](http://i.imgur.com/pYzXO0o.png)
+
+#### 新建防火墙策略
+* 防火墙名称和描述可以随便填
+* 添加两个 TCP 端口，22 和 8888
+
+> ![](http://i.imgur.com/KC3BQSQ.png)
+
+#### 最后记得选择刚刚建好的防火墙策略，然后再点击提交订单
+
+> ![](http://i.imgur.com/CCcxFzz.png)
+
+#### 等云主机创建好之后，控制台里能看到主机的 IP、用户名、密码
+
+> ![](http://i.imgur.com/LPg4zd4.png)
 
 （未完待续...）
