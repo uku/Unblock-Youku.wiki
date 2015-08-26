@@ -77,3 +77,23 @@ chkconfig squid on
 ```
 systemctl status squid
 ```
+
+## 步骤四：设置自动更新 Squid 的网络白名单
+
+依次运行下面的命令
+```
+yum install -y python-pip
+pip install requests
+curl -o /opt/update.py https://gist.githubusercontent.com/zhuzhuor/32441c84b1cc714bdd78/raw/d6fe1a7bc7385cf4ef83dc4931f45b32d7f95efc/update.py
+```
+
+运行下面的命令
+```
+crontab -e
+```
+
+填入下面的内容并保存
+```
+1 1 * * * python /opt/update.py
+```
+
