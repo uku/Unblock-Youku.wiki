@@ -3,25 +3,22 @@
 **欢迎使用我们的美团云推荐链接 [https://mos.meituan.com/r/6a643d0d9a](https://mos.meituan.com/r/6a643d0d9a)**，
 用这链接注册的美团云账户的第一笔充值或者消费的 20% 会赠予我们
 
-本文初写于 2015 年 8 月，最新的美团云购买流程可能会略有不同，但是步骤二及以后的服务器安装和配置过程还是不变的
 
 ## 步骤一：购买美团云云主机
 
 #### 选择最低的配置 1 核 1G 内存，操作系统选择 CentOS 7.0 64位
 
-> ![](http://i.imgur.com/5sbobam.png)
+> ![](https://lh3.googleusercontent.com/-vdCjaO_Cjc8/VpXwY3iFafI/AAAAAAAAAEE/1g4YTMaOkNU/s1600/1.PNG)
 
-#### 选择 **0GB 数据盘 1Mb 带宽**（这时价格会变成 65 元）
+#### 选择 **0GB 数据盘 1Mb 带宽**
 
-> ![](http://i.imgur.com/RVVHNJ0.png)
+> ![](https://lh3.googleusercontent.com/-Xgm9SNN0mlQ/VpXwpRwoeWI/AAAAAAAAAEM/qAl9w9-4_wk/s1600/2.PNG)
 
-#### 设置主机名、登录方式、续费周期、防火墙
-* 主机名随便起，例如 proxy
-* 登录方式选择 **密码**
-* 续费周期可以按需选择，推荐 **月付费**
-* 点击防火墙设置的下拉菜单，选择 **新建防火墙策略**
+#### 设置防火墙
 
-> ![](http://i.imgur.com/pYzXO0o.png)
+* 点击防火墙设置按钮，在下拉菜单中选择 **新建防火墙策略**
+
+> ![](https://lh3.googleusercontent.com/-lMDrG4tOpIk/VpXyR77DsdI/AAAAAAAAAEg/nKgXkbHgWMg/s1600/4.PNG)
 
 #### 新建防火墙策略
 * 防火墙名称和描述可以随便填
@@ -29,9 +26,13 @@
 
 > ![](http://i.imgur.com/KC3BQSQ.png)
 
-#### 最后记得选择刚刚建好的防火墙策略，然后再点击提交订单
+#### 最后记得选择刚刚建好的防火墙策略，然后再点击下一步
 
-> ![](http://i.imgur.com/CCcxFzz.png)
+> ![](https://lh3.googleusercontent.com/-TV9x-Y7HQSw/VpXy0EM-9LI/AAAAAAAAAEo/jQ9HNGiEpD0/s1600/5.PNG)
+
+#### 最后填写主机名字，随便起即可。登录方式选密码。计费周期可以根据自己需要选择。确认所有信息无误之后提交订单。
+
+> ![](https://lh3.googleusercontent.com/-GjacLmpNibo/VpXzgZAOMCI/AAAAAAAAAEw/KEJbAo8_sT0/s1600/6.PNG)
 
 #### 等云主机创建好之后，控制台里能看到主机的 IP、用户名、密码
 
@@ -98,4 +99,3 @@ crontab -e
 ```
 1 1 * * * python /opt/update.py
 ```
-
