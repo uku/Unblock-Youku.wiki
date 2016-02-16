@@ -12,13 +12,7 @@
 
 请重装官方最新版 Chrome 或在页面 [chrome://chrome](chrome://chrome) 手动升级至最新版之后再试
 
-## 2. 关闭 Chrome 后扩展程序消失，需要重新安装
-
-请访问 http://uku.im/crx 下载 Unblock-Youku 的安装文件，文件的后缀名为 crx
-
-之后把 crx 文件拖入 [chrome://extensions](chrome://extensions) 页面，Chrome 会自动提示安装
-
-## 3. 装上了但是不起效，或者某天突然不起效了
+## 2. 装上了但是不起效，或者某天突然不起效了
 
 请点开浏览器右上角的 Unblock-Youku 图标查看扩展程序运行的模式，如果是普通模式可以改为转发模式试试，如果是精简模式请试试别的两个模式
 
@@ -26,11 +20,11 @@
 
 另外，Unblock-Youku 扩展程序常根据各个网站的变化来进行相应的修复更新。但是 Chrome 浏览器可能不能及时地自动更新扩展程序，推荐手动更新一下所有的扩展程序。手动更新请访问 [chrome://extensions](chrome://extensions) 页面，勾选上 dev mode，然后点击 update extensions 按钮
 
-## 4. 安装插件之后视频反而不能播放了
+## 3. 安装插件之后视频反而不能播放了
 
 由于插件的运行需要调动代理，如果网络中的防火墙规则或者是自己电脑的防火墙对代理有限制的话可能会发生冲突导致无法播放。因此，请尽量避免在学校或者单位这些有防火墙规则的地方使用，同时也请确保电脑防火墙不会对代理进行拦截（根据用户的反映，目前avast!邮件防护的SSL扫描会与代理发生冲突，因此请各位尽量改用其他的防毒软件，或者将相应的功能关闭）
 
-## 5. Unblock Youku的图标变成灰色，指针划过时提示"Unblock Youku isn't working"
+## 4. Unblock Youku的图标变成灰色，指针划过时提示"Unblock Youku isn't working"
 
 出现这种情况多数是因为程序的完整性被破坏，导致插件无法正常运作。请先在插件管理面板（地址栏输入chrome://extensions/）卸载Unblock Youku，然后重新从Chrome网上商店下载安装。
 
