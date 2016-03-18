@@ -95,7 +95,9 @@ curl -o /opt/update.py https://gist.githubusercontent.com/zhuzhuor/32441c84b1cc7
 EDITOR=nano crontab -e
 ```
 
-填入下面的内容然后点击 Ctrl + x 保存退出
+填入下面的内容然后
 ```
 1 1 * * * python /opt/update.py
 ```
+
+点击 Ctrl + x 保存退出
