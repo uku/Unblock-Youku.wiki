@@ -92,10 +92,10 @@ curl -o /opt/update.py https://gist.githubusercontent.com/zhuzhuor/32441c84b1cc7
 
 运行下面的命令
 ```
-crontab -e
+EDITOR=nano crontab -e
 ```
 
-填入下面的内容并保存
+填入下面的内容然后点击 Ctrl + x 保存退出
 ```
 1 1 * * * python /opt/update.py
 ```
