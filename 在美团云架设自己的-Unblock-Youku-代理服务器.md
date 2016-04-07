@@ -65,11 +65,6 @@ mv /etc/squid/squid.conf /etc/squid/squid.conf.bak
 curl -o /etc/squid/squid.conf https://gist.githubusercontent.com/zhuzhuor/6b50406a9040e5c0b79d/raw/5e22f4b94158baacbb2c8b314c47e7ba763bbf6d/squid.conf
 ```
 
-稍微检查下 `/etc/squid/squid.conf` 文件的内容，如有问题可以手动改成 http://git.io/vOLcM 里的内容
-```
-cat /etc/squid/squid.conf
-```
-
 开始运行 Squid
 ```
 service squid start
@@ -88,16 +83,5 @@ systemctl status squid
 yum install -y python-pip
 pip install requests
 curl -o /opt/update.py https://gist.githubusercontent.com/zhuzhuor/32441c84b1cc714bdd78/raw/d6fe1a7bc7385cf4ef83dc4931f45b32d7f95efc/update.py
+echo "1 1 * * * python /opt/update.py" | crontab -
 ```
-
-运行下面的命令
-```
-EDITOR=nano crontab -e
-```
-
-填入下面的内容然后
-```
-1 1 * * * python /opt/update.py
-```
-
-点击 Ctrl + x 保存退出
