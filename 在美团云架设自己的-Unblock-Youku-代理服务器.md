@@ -51,7 +51,7 @@
 
 登录之后分别逐行运行下面的命令
 ```
-rpm -iUvh https://dl.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-5.noarch.rpm
+rpm -iUvh https://dl.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-6.noarch.rpm
 yum update -y
 yum install -y squid
 ```
