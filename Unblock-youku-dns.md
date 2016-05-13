@@ -47,3 +47,10 @@ Wifi下也可以使用这个改dns(不会手动改的话就用这类app吧)
 <https://github.com/uku/Unblock-Youku/issues/618>
 <br>
 <br>
+论坛地址
+<br>
+<https://bbs.uku.im>
+  
+  
+顺便。。欢迎大家捐助。。
+https://www.uku.im/
