@@ -16,4 +16,10 @@
 <br>
 https://play.google.com/store/apps/details?id=com.burakgon.dnschanger
 <br>
-不过这个有点烦。。有广告。。第二次开始使用时会让你去play商店给五星。。你可以点rate。。 play商店弹出来后直接退出play商店。。
+不过这个有点烦。。有广告。。第二次开始使用时会让你去play商店给五星。。你可以点rate。。 play商店弹出来后直接退出play商店。。就可以继续使用了。。（汗。。貌似有几个被骗去真给5星了？）
+<br>
+<br>
+如果实在不爽那广告的话,你可以去下载去广告版（有的话）或找别的一样功能的app(我懒得找。。只是随便点了play商店第一个搜索结果。。喵。。)
+<br>
+<br>
+Wifi下也可以使用这个改dns(不会手动改的话就用这类app吧)
