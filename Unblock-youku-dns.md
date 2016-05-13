@@ -1,3 +1,13 @@
+有问题先查看  
+<http://ipservice.163.com/isFromMainland>  
+是否为true,如果显示false那多半是你的设置问题。
+<br>  
+如果设置dns后所有的网站都打不开的话先把dns换回去自动然后去  
+<https://status.uku.im/>  
+看看dns是否在线 （绿色箭头向上）  
+如果显示在线请ping dns 看看 延迟有多高 在以下3个DNS选出延迟最低的DNS（别问我怎么ping...去问谷歌（嘛。。百度也行）
+<br>
+<br>
 主力DNS
 <br>
 158.69.209.100
@@ -37,6 +47,3 @@ Wifi下也可以使用这个改dns(不会手动改的话就用这类app吧)
 <https://github.com/uku/Unblock-Youku/issues/618>
 <br>
 <br>
-<iframe frameborder="no" border="0" marginwidth="0" marginheight="0" width=330 height=86 src="http://music.163.com/outchain/player?type=2&id=409872504&auto=1&height=66"></iframe>  
-  
-  
