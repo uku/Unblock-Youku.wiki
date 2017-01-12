@@ -1,4 +1,4 @@
-**[This functionality doesn't work anymore! Please stay tuned for further updates.]**
+**[This functionality doesn't work anymore! Please visit https://www.uku.im for new methods.]**
 
 
 ***
