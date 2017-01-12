@@ -1,3 +1,5 @@
+【安卓系统已经于5.0版本原生支持pac，请各位直接在wifi设置下修改pac。5.0以下的用户请安装drony配合使用】
+
 (如有關於本地代理的問題可至[Issue #80](https://github.com/zhuzhuor/Unblock-Youku/issues/80)發表)
 
 Unblock Youku 計劃中@zhuzhuor 提供了一個pac自動代理設定, 給chrome以外的browser及ios自動解除限制
