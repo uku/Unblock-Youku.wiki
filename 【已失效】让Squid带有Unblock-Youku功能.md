@@ -1,3 +1,5 @@
+【此文章所使用的方法已经过时，有需要使用squid运行unblock youku相关功能的请参照[这篇](https://github.com/uku/Unblock-Youku/wiki/%E5%9C%A8%E7%BE%8E%E5%9B%A2%E4%BA%91%E6%9E%B6%E8%AE%BE%E8%87%AA%E5%B7%B1%E7%9A%84-Unblock-Youku-%E4%BB%A3%E7%90%86%E6%9C%8D%E5%8A%A1%E5%99%A8)文章】
+
 关于用squid和unblock-youku的结合
 
 ## 准备工作：
