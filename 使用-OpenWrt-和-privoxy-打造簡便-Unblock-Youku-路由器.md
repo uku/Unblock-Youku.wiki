@@ -2,7 +2,7 @@
 
 記得很久前有人就問過在路由器如何設置 Unblock Youku，後來更有一篇教程，通過 Squid 來達成 Unblock Youku 功能。
 
-對於一般家居用的路由器來說，都是基於 MIPS LE（Boardcom）或 MIPS BE（Atheros）Unblock Youku 伺服器使用之 Node.js 對 MIPS 支援性很差，很難用來運行轉發代理，而 Squid 倒是可以在家用路由器運行，不過一來 Squid 設定複雜我不會設，二來我正好在 [Issue #80](https://github.com/uku/Unblock-Youku/issues/80) 中為了 Android 也能解鎖, 用 privoxy 運行轉發代理可以直接把設定搬過來用, 所以這個教程使用的軟件為 privoxy。
+對於一般家居用的路由器來說，都是基於 MIPS LE（Boardcom）或 MIPS BE（Atheros）。Unblock Youku 伺服器使用之 Node.js 對 MIPS 支援性很差，很難用來運行轉發代理，而 Squid 倒是可以在家用路由器運行，不過一來 Squid 設定複雜我不會設，二來我正好在 [Issue #80](https://github.com/uku/Unblock-Youku/issues/80) 中為了 Android 也能解鎖, 用 privoxy 運行轉發代理可以直接把設定搬過來用, 所以這個教程使用的軟件為 privoxy。
 
 要求：已安裝 OpenWrt 系統的路由器。
 
