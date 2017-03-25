@@ -15,9 +15,9 @@
 3. 想仅通过修改DNS来达到Unblock效果的人
 
 ## 使用方式
-1. **手动**在系统设置中将DNS为Unblock youku的DNS服务器地址。
-2. 使用能修改DNS的第三方应用程序来修改DNS。（如Andriod系统可下载「[DNS Changer](https://play.google.com/store/apps/details?id=com.burakgon.dnschanger)」）  
-  
+1. 手动在系统设置中将DNS为Unblock youku的DNS服务器地址。
+2. 使用能控制DNS的第三方应用程序来修改DNS。（如Andriod系统可下载「[DNS Changer](https://play.google.com/store/apps/details?id=com.burakgon.dnschanger)」）  
+
 ## 常见问题
 ### DNS设置校验
 在遇到使用上的问题时，可先用浏览器打开<br>
@@ -32,12 +32,12 @@ http://ipservice.163.com/isFromMainland<br><br>
 ### 在设置DNS后所有的网站都打不开
 你可以按照以下步骤来检查<br>
 1. 将DNS设置还原为自动获取<br>
-2. 用浏览器查看[Unblock Youku 服务器状态](https://status.uku.im/>)<br>
+2. 用浏览器查看[Unblock Youku 服务器状态](https://status.uku.im/)<br>
 3. 检查DNS服务器是否在线（向上的绿色箭头）<br>
 
 ## 问题反馈
 ### Github Issues
-在遇到如「改dns后部分网站打不开」的情况可以到下面反馈<br>
+在遇到诸如「改dns后部分网站打不开」的情况可以到下面反馈<br>
 <br>
 [新的DNS服务器(DNS的问题请集中在这反馈)](https://github.com/uku/Unblock-Youku/issues/618)
 <br>
