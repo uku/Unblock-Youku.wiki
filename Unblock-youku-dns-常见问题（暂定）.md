@@ -1,67 +1,48 @@
-主力DNS
-<br>
-158.69.209.100
-<br>
-备用DNS
-<br>
-45.32.72.192
-<br>
-45.63.69.42
-<br>
-已停用的DNS
-<br>
-192.241.222.103(这个运行时间好像蛮长的？
-<br>
-104.236.189.178
-<br>
-<br>
-给那些3G(4G还是什么都行。流量？data?)不想使用PAC 和 root来改dns或使用chinatunnel的人
-<br>
-可以使用改dns 的app(dns全局代理？）来修改dns
-<br>
-例子
-<br>
-<https://play.google.com/store/apps/details?id=com.burakgon.dnschanger>
-<br>
-不过这个有点烦。。有广告。。第二次开始使用时会让你去play商店给五星。。你可以点rate。。 play商店弹出来后直接退出play商店。。就可以继续使用了。。（汗。。貌似有几个真被骗去给5星了？）
-<br>
-<br>
-如果实在不爽那广告的话,你可以去下载去广告版（有的话）或找别的一样功能的app(我懒得找。。只是随便点了play商店第一个搜索结果。。喵。。)
-<br>
-<br>
-Wifi下也可以使用这个改dns(不会手动改的话就用这类app吧)
-<br>
-<br>  
-  
-  
-  
-  
-常见问题
-  
-有问题先查看  
-<http://ipservice.163.com/isFromMainland>  
-是否为true,如果显示false那多半是你的设置问题。
-<br>  
-如果设置dns后所有的网站都打不开的话先把dns换回去自动，然后去  
-<https://status.uku.im/>  
-看看dns是否在线 （绿色箭头向上）  
-如果显示在线请ping dns 看看 延迟有多高 在以下3个DNS选出延迟最低的DNS（别问我怎么ping...去问谷歌（嘛。。百度也行）  
+## DNS服务器地址
+**主力DNS**<br>
+158.69.209.100<br>
+**备用DNS**<br>
+45.32.72.192<br>
+45.63.69.42<br>
 
-<br>
-<br>  
-如果使用遇到什么问题（例子：改dns后部分网站打不开）可以到下面这issues去反馈
-<br>
-<https://github.com/uku/Unblock-Youku/issues/618>
-<br>
-<br>
-论坛地址
-<br>
-<https://bbs.uku.im>
+**已停用的DNS**<br>
+<del>192.241.222.103</del><br>
+<del>104.236.189.178</del><br>
+
+## 面向人群
+1. 不想使用PAC的人
+2. 不想使用Root权限来Unblock的人
+3. 想仅通过修改DNS来达到Unblock效果的人
+
+## 使用方式
+1. **手动**在系统设置中将DNS为Unblock youku的DNS服务器地址。
+2. 使用能修改DNS的第三方应用程序来修改DNS。（如Andriod系统可下载「[DNS Changer](https://play.google.com/store/apps/details?id=com.burakgon.dnschanger)」）  
   
-  
-顺便。。欢迎大家捐助。。
+## 常见问题
+### DNS设置校验
+在遇到使用上的问题时，可先用浏览器打开<br>
+http://ipservice.163.com/isFromMainland<br><br>
+在DNS设置正常的情况下，会返回为true，如果显示false那多半是你的设置问题。
+
+### DNS择优
+**在DNS服务器均在线的时候**<br>
+可以通过`ping <ip>`命令选出延迟最低的DNS<br>
+如；`ping 158.69.209.100`<br>
+
+### 在设置DNS后所有的网站都打不开
+你可以按照以下步骤来检查<br>
+1. 将DNS设置还原为自动获取<br>
+2. 用浏览器查看[Unblock Youku 服务器状态](https://status.uku.im/>)<br>
+3. 检查DNS服务器是否在线（向上的绿色箭头）<br>
+
+## 问题反馈
+### Github Issues
+在遇到如「改dns后部分网站打不开」的情况可以到下面反馈<br>
+<br>
+[新的DNS服务器(DNS的问题请集中在这反馈)](https://github.com/uku/Unblock-Youku/issues/618)
+<br>
+### Unblock Youku 论坛
+[https://bbs.uku.im](https://bbs.uku.im)
+
+## 捐助
 https://www.uku.im/
-
-第一次写wiki没写好请多见谅  
-求大神来修改成，人看的格式
-这根本就是我的自言自语嘛！
