@@ -16,7 +16,7 @@
 
 ## 使用方式
 1. 手动在系统设置中将DNS为Unblock youku的DNS服务器地址。
-2. 使用能控制DNS的第三方应用程序来修改DNS。（如Andriod系统可下载「[DNS Changer](https://play.google.com/store/apps/details?id=com.burakgon.dnschanger)」）  
+2. 使用能控制DNS的第三方应用程序来修改DNS。（如Android系统可下载「[SkyOlin DNS](https://play.google.com/store/apps/details?id=com.skyolin.skyolindns)」）  
 
 ## 常见问题
 ### DNS设置校验
